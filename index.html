@@ -1,0 +1,1240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Haveli Grill - Amazing & Delicious Food</title>
+  <meta name="title" content="Haveli Grill - Amazing & Delicious Food">
+  <meta name="description" content="This is a Restaurant html template made by Shameer & Zaha">
+  
+  <!--logo we use-->
+  <link rel="shortcut icon" href="./favicon.svg" type="image/svg+xml">
+
+  <!--import some google font link-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Forum&display=swap" rel="stylesheet">
+  
+  <!-- custom css link-->
+  <link rel="stylesheet" href="./assets/css/style.css">
+  
+  <!--preload images-->
+  <link rel="preload" as="image" href="./assets/images/hero-slider-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slider-3.jpg">
+</head>
+
+<body id="top">
+  <!--#PRELOADER-->
+  <div class="preload" data-preaload>
+    <div class="circle"></div>
+    <p class="text">Haveli Grill</p>
+  </div>
+  <!--#TOP BAR-->
+  <div class="topbar">
+    <div class="container">
+      <address class="topbar-item">
+        <div class="icon">
+          <ion-icon name="location-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span">
+          Husainabad St, karachi, Pakistan
+        </span>
+      </address>
+      <div class="separator"></div>
+      <div class="topbar-item item-2">
+        <div class="icon">
+          <ion-icon name="time-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span">Daily : 8.00 am to 4.00 pm</span>
+      </div>
+      <a href="#" class="topbar-item link">
+        <div class="icon">
+          <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span">+92 310 3034212</span>
+      </a>
+      <div class="separator"></div>
+      <a href="#" class="topbar-item link">
+        <div class="icon">
+          <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+        </div>
+        <span class="span"><u><em>HaveliGrill20@gmail.com</em></u></span>
+      </a>
+    </div>
+  </div>
+
+  <!--#HEADER-->
+  <header class="header" data-header>
+    <div class="container">
+      <a href="#" class="logo">
+        <img src="assets\images\1d47b1be-ff35-44b1-bf18-17d9cd967598.png" width="160" height="50" alt="Haveli Grill - Home">
+      </a>
+      <nav class="navbar" data-navbar>
+        <button class="close-btn" aria-label="close menu" data-nav-toggler>
+          <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+        </button>
+        <a href="#" class="logo">
+          <img src="assets\images\1d47b1be-ff35-44b1-bf18-17d9cd967598.png" width="160" height="50" alt="Grill - Home">
+        </a>
+        <ul class="navbar-list">
+          <li class="navbar-item">
+            <a href="#home" class="navbar-link hover-underline active">
+              <div class="separator"></div>
+              <span class="span">Home</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="#menu" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Menus</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="#about" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">About Us</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="#contactus" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Contact</span>
+            </a>
+          </li>
+            <li class="navbar-item">
+            <a href="#subscribe" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Subscription</span>
+            </a>
+          </li>
+          <li class="navbar-item">
+            <a href="javascript:void(0)" onclick="logout()" class="navbar-link hover-underline">
+              <div class="separator"></div>
+              <span class="span">Logout</span>
+            </a>
+          </li>
+        </ul>
+        
+        <div class="text-center">
+          <p class="headline-1 navbar-title">Visit Us</p>
+          <address class="body-4">
+            Husainabad Food St, Karachi <br> Pakistan
+          </address>
+          <p class="body-4 navbar-text">Open: 8.30 am - 4.30pm</p>
+          <a href="#" class="body-4 sidebar-link">HaveliGrill20@gmail.com</a>
+          <div class="separator"></div>
+          <p class="contact-label">Booking Request</p>
+          <a href="#" class="body-1 contact-number hover-underline">
+            +92 310 3034212
+          </a>
+        </div>
+
+      </nav>
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <span class="line line-1"></span>
+        <span class="line line-2"></span>
+        <span class="line line-3"></span>
+      </button>
+      <div class="overlay" data-nav-toggler data-overlay></div>
+    </div>
+  </header>
+  <main>
+    <article>
+      <!--#HERO-->
+      <section class="hero text-center" aria-label="home" id="home">
+
+        <ul class="hero-slider" data-hero-slider>
+          <li class="slider-item active" data-hero-slider-item>
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-1.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">Tradational & Hygine</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              For the love of <br> delicious food
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Come with family & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#menu" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-2.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">delightful experience</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              Flavors Inspired by <br> the Seasons
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Come with family & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+
+          </li>
+
+          <li class="slider-item" data-hero-slider-item>
+
+            <div class="slider-bg">
+              <img src="./assets/images/hero-slider-3.jpg" width="1880" height="950" alt="" class="img-cover">
+            </div>
+
+            <p class="label-2 section-subtitle slider-reveal">amazing & delicious</p>
+
+            <h1 class="display-1 hero-title slider-reveal">
+              Where every flavor <br>
+              tells a story
+            </h1>
+
+            <p class="body-2 hero-text slider-reveal">
+              Come with family & feel the joy of mouthwatering food
+            </p>
+
+            <a href="#menu" class="btn btn-primary slider-reveal">
+              <span class="text text-1">View Our Menu</span>
+              <span class="text text-2" aria-hidden="true">View Our Menu</span>
+            </a>
+          </li>
+        </ul>
+        <button class="slider-btn prev" aria-label="slide to previous" data-prev-btn>
+          <ion-icon name="chevron-back"></ion-icon>
+        </button>
+
+        <button class="slider-btn next" aria-label="slide to next" data-next-btn>
+          <ion-icon name="chevron-forward"></ion-icon>
+        </button>
+         <a href="#contactus" class="hero-btn has-after">
+          <img src="./assets/images/hero-icon.png" width="48" height="48" alt="booking icon">
+          <span class="label-2 text-center span">Book A Table</span>
+        </a>
+      </section>
+      <!-- #SERVICE-->
+       <section class="section service bg-black-10 text-center" aria-label="service">
+        <div class="container">
+          <p class="section-subtitle label-2">Flavors For Royalty</p>
+          <h2 class="headline-1 section-title">We Offer Top Notch</h2>
+          <p class="section-text">
+             Discover a world of taste where quality ingredients, skilled chefs, and elegant presentation come together to create unforgettable meals
+          </p>
+          <ul class="grid-list">
+            <li>
+              <div class="service-card">
+
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-1.jpg" width="285" height="336" loading="lazy" alt="Breakfast"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a href="#">Breakfast</a>
+                  </h3>
+                  <p class="card-text">Freshly prepared morning meals to start your day right.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-2.jpg" width="285" height="336" loading="lazy" alt="Appetizers"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a href="#">Appetizers</a>
+                  </h3>
+                  <p class="card-text">Delicious starters crafted to awaken your appetite.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="service-card">
+
+                <a href="#" class="has-before hover:shine">
+                  <figure class="card-banner img-holder" style="--width: 285; --height: 336;">
+                    <img src="./assets/images/service-3.jpg" width="285" height="336" loading="lazy" alt="Drinks"
+                      class="img-cover">
+                  </figure>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="title-4 card-title">
+                    <a href="#">Drinks</a>
+                  </h3>
+                  <p class="card-text">Refreshing beverages made with fresh fruits and premium blends.</p>
+                </div>
+              </div>
+            </li>
+
+          </ul>
+
+          <img src="./assets/images/shape-1.png" width="246" height="450" loading="lazy" alt="shape"
+            class="shape shape-1 move-anim">
+          <img src="./assets/images/shape-2.png" width="343" height="345" loading="lazy" alt="shape"
+            class="shape shape-2 move-anim">
+
+        </div>
+      </section>
+
+
+      <!--#ABOUT-->
+      <section class="section about text-center" aria-labelledby="about-label" id="about">
+        <div class="container">
+
+          <div class="about-content">
+
+            <p class="label-2 section-subtitle" id="about-label">Our Story</p>
+
+            <h2 class="headline-2 section-title">Every Flavour Tells a Story</h2>
+
+            <p class="section-text">
+              Haveli Grill was founded with a passion for bringing authentic flavors and rich culinary traditions to your table. Every dish we serve is inspired by time-honored recipes, prepared with the finest ingredients and a modern touch. Our journey is driven by quality, hospitality, and the love of creating unforgettable dining experiences for every guest who walks through our doors.
+            </p>
+
+            <div class="contact-label">Book Through Call</div>
+
+            <a href="#" class="body-1 contact-number hover-underline">+92 310 3034212</a>
+
+            <a href="blog.html" class="btn btn-primary">
+              <span class="text text-1">Read More</span>
+              <span class="text text-2" aria-hidden="true">Read More</span>
+            </a>
+          </div>
+
+          <figure class="about-banner">
+            <img src="./assets/images/about-banner.jpg" width="570" height="570" loading="lazy" alt="about banner"
+              class="w-100" data-parallax-item data-parallax-speed="1">
+
+            <div class="abs-img abs-img-1 has-before" data-parallax-item data-parallax-speed="1.75">
+              <img src="assets\images\Chief.jpg" width="285" height="285" loading="lazy" alt=""
+                class="w-100">
+            </div>
+
+            <div class="abs-img abs-img-2 has-before">
+              <img src="./assets/images/badge-2.png" width="133" height="134" loading="lazy" alt="Since 1990 we are serve">
+            </div>
+
+          </figure>
+
+          <img src="./assets/images/shape-3.png" width="197" height="194" loading="lazy" alt="" class="shape">
+
+        </div>
+      </section>
+
+      <!--#SPECIAL DISH-->
+      <section class="special-dish text-center" aria-labelledby="dish-label">
+
+        <div class="special-dish-banner">
+          <img src="./assets/images/special-dish-banner.jpg" width="940" height="900" loading="lazy" alt="special dish"
+            class="img-cover">
+        </div>
+
+        <div class="special-dish-content bg-black-10">
+          <div class="container">
+
+            <img src="./assets/images/badge-1.png" width="28" height="41" loading="lazy" alt="badge" class="abs-img">
+
+            <p class="section-subtitle label-2">Special Dish</p>
+
+            <h2 class="headline-1 section-title">Lasagna</h2>
+
+            <p class="section-text">
+              Our special Lasagna is crafted with layers of fresh pasta, slow-cooked sauce, and rich, creamy cheese. Every bite delivers a perfect blend of flavor and comfort, making it one of our most-loved dishes. It’s a hearty classic prepared with care and served with pride.
+            </p>
+
+            <div class="wrapper">
+              <del class="del body-3">Rs.2299</del>
+
+              <span class="span body-1">Rs.1799</span>
+            </div>
+
+            <a href="#menu" class="btn btn-primary">
+              <span class="text text-1">View All Menu</span>
+              <span class="text text-2" aria-hidden="true">View All Menu</span>
+            </a>
+
+          </div>
+        </div>
+
+        <img src="./assets/images/shape-4.png" width="179" height="359" loading="lazy" alt="" class="shape shape-1">
+
+        <img src="./assets/images/shape-9.png" width="351" height="462" loading="lazy" alt="" class="shape shape-2">
+
+      </section>
+
+      <!--#MENU-->
+      <section class="section menu" aria-label="menu-label" id="menu">
+        <div class="container">
+          <p class="section-subtitle text-center label-2">Special Selection</p>
+          <h2 class="headline-1 section-title text-center">Delicious Menu</h2>
+          <div class="category-menu">
+            <a href="#Biryani">Biryani</a>
+            <a href="#Burger">Burgers</a>
+            <a href="#Desi-food">Desi Food</a>
+            <a href="#Pizza">Pizza</a>
+            <a href="#Dessert">Desserts</a>
+            <a href="#Drink">Drinks</a>
+          </div>
+          
+          <ul class="grid-list">
+            <!-- Greek Salad -->
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                <img src="./assets/images/menu-1.png" width="100" height="100" loading="lazy" alt="Greek Salad" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Greek Salad</a></h3>
+                    <span class="badge label-1">Seasonal</span>
+                    <span class="span title-2">Price.700</span>
+                  </div>
+                  <p class="card-text label-1">Tomatoes, green bell pepper, sliced cucumber, onion, olives, and feta cheese.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Lasagne -->
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                <img src="./assets/images/menu-2.png" width="100" height="100" loading="lazy" alt="Lasagne" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Lasagne</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.1799</span>
+                  </div>
+                  <p class="card-text label-1">Layers of fresh pasta, rich tomato sauce, ground meat, and melted cheese.</p>
+                </div>
+              </div>
+            </li> 
+
+            <!-- Tokusen Wagyu -->
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-4.png" width="100" height="100" loading="lazy"       alt="Tokusen Wagyu" class="img-cover">
+                </figure>
+                <div>
+                <div class="title-wrapper">
+                  <h3 class="title-3"><a href="#" class="card-title">Tokusen Wagyu</a></h3>
+                  <span class="badge label-1">New</span>
+                  <span class="span title-2">Price.1999</span>
+                </div>
+                <p class="card-text label-1">Premium Wagyu beef, seared to perfection, served with seasonal vegetables.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Olivas Rellenas -->
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-5.png" width="100" height="100" loading="lazy"       alt="Olivas Rellenas" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Olivas Rellenas</a></h3>
+                    <span class="span title-2">Price.1399</span>
+                  </div>
+                  <p class="card-text label-1">Avocados stuffed with crab salad, red bell pepper, and herbs.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Opu Fish -->
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="./assets/images/menu-6.png" width="100" height="100" loading="lazy" alt="Opu Fish" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Opu Fish</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.2200</span>
+                  </div>
+                  <p class="card-text label-1">Grilled fish with a zesty lemon butter sauce and seasonal greens.</p>
+                </div>
+              </div>
+            </li>
+
+            <!-- Biryani Category -->
+            <li class="full-width-heading" id="Briyani">
+              <h2 class="category-title">🍗 Biryani</h2>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu6.png" width="100" height="100" loading="lazy" alt="Chicken Biryani" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Biryani</a></h3>
+                    <span class="span title-2">Price.699</span>
+                  </div>
+                  <p class="card-text label-1">Fragrant basmati rice with tender chicken, spices, and herbs.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-8.png" width="100" height="100" loading="lazy" alt="Beef Biryani" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Beef Biryani</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.899</span>
+                  </div>
+                  <p class="card-text label-1">Slow-cooked beef with fragrant rice, aromatic spices, and caramelized onions.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width:100; --height:100;">
+                  <img src="assets\images\mutton-briyani.png" width="100" height="100" loading="lazy" alt="Mutton Biryani" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Mutton Biryani</a></h3>
+                    <span class="badge label-1">Popular</span>
+                    <span class="span title-2">Price.1599</span>
+                  </div>
+                  <p class="card-text label-1">Tender mutton pieces cooked with aromatic basmati rice.</p>
+                </div>
+              </div>
+            </li>
+
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-9.png" width="100" height="100" loading="lazy" alt="Pulao" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Pulao</a></h3>
+                    <span class="span title-2">Price.750</span>
+                  </div>
+                  <p class="card-text label-1">Fluffy rice cooked with mild spices and vegetables for a wholesome taste.</p>
+                </div>
+              </div>
+            </li>
+
+
+            <!-- Burger Category -->
+            <li class="full-width-heading">
+              <h2 class="category-title" id="Burger">🍔 Burgers</h2>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-10.png" width="100" height="100" loading="lazy" alt="Burger" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">zinger-burger</a></h3>
+                    <span class="span title-2">Price.899</span>
+                  </div>
+                  <p class="card-text label-1">Crispy chicken fillet with spicy mayo, lettuce, and cheese in a toasted bun.</p>  
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width:100; --height:100;">
+                  <img src="assets\images\Double-zinger.png" width="100" height="100" loading="lazy" alt="Double Zinger Burger" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Double Zinger Burger</a></h3>
+                    <span class="badge label-1">Best Seller</span>
+                    <span class="span title-2">Price.1299</span>
+                  </div>
+                  <p class="card-text label-1">Two crispy chicken fillets with extra cheese and sauce.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-11.png" width="100" height="100" loading="lazy" alt="Zinger Burger" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Beef-Burger</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.999</span>
+                  </div>
+                  <p class="card-text label-1">Juicy beef patty with fresh lettuce, tomato, and special sauce in a soft bun.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-12.png" width="100" height="100" loading="lazy" alt="Chicken              Paratha" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Paratha</a></h3>
+                    <span class="span title-2">Price.499</span>
+                  </div>
+                  <p class="card-text label-1">Flaky paratha stuffed with spiced chicken and served with chutney.</p>
+                </div>
+              </div>
+            </li>
+
+
+            <!-- Desi Food Category -->
+            <li class="full-width-heading">
+              <h2 class="category-title" id="Desi-food">🍲 Desi Dishes</h2>
+            </li>
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width:100; --height:100;">
+                  <img src="assets\images\Daal-makni.png" width="100" height="100" loading="lazy" alt="Daal Makhni" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Daal Makhni</a></h3>
+                    <span class="span title-2">Price.899</span>
+                  </div>
+                  <p class="card-text label-1">Creamy black lentils slow-cooked with butter and spices.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width:100; --height:100;">
+                  <img src="assets\images\Cheiken-handi.png" width="100" height="100" loading="lazy" alt="Chicken Handi" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Handi</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.2599</span>
+                  </div>
+                  <p class="card-text label-1">Creamy chicken curry cooked in traditional handi style.</p>
+                </div>
+              </div>
+            </li>
+
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-13.png" width="100" height="100" loading="lazy" alt="Chicken Karahi" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Karahi</a></h3>
+                    <span class="badge label-1">Popular</span>
+                    <span class="span title-2">Price.2499</span>
+                  </div>
+                  <p class="card-text label-1">Traditional chicken karahi cooked with tomatoes, green chilies,and spices.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-14.png" width="100" height="100" loading="lazy" alt="Beef Nihari" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Beef Nihari</a></h3>
+                    <span class="badge label-1">Chef's Special</span>
+                    <span class="span title-2">Price.2999</span>
+                  </div>
+                  <p class="card-text label-1">Slow-cooked beef stew with rich spices, served with naan.</p>
+                </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                 <img src="assets\images\Menu-15.png" width="100" height="100" loading="lazy" alt="Chicken Fried Rice" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Fried Rice</a></h3>
+                    <span class="span title-2">Price.1199</span>
+                  </div>
+                 <p class="card-text label-1">Wok-fried rice with chicken, vegetables, and soy sauce.</p>
+               </div>
+             </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                 <img src="assets\images\Menu-16.jpg" width="100" height="100" loading="lazy" alt="Chicken          Shawarma" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Shawarma</a></h3>
+                    <span class="badge label-1">Best Seller</span>
+                    <span class="span title-2">Price.699</span>
+                 </div>
+                  <p class="card-text label-1">Juicy chicken shawarma wrapped with garlic sauce and fries.</p>
+               </div>
+              </div>
+            </li>
+
+            <!-- Pizza Category -->
+            <li class="full-width-heading" >
+              <h2 class="category-title" id="Pizza">🍕 Pizza</h2>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-16.png" width="100" height="100" loading="lazy" alt="Margherita Pizza" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Margherita Pizza</a></h3>
+                   <span class="span title-2">Price.2199</span>
+                 </div>
+                 <p class="card-text label-1">Classic pizza with mozzarella, tomatoes, and basil.</p>
+               </div>
+              </div>
+            </li>
+
+            <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-17.png" width="100" height="100" loading="lazy" alt="Pepperoni Pizza" class="img-cover">
+                </figure>
+                <div>
+                  <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Afghani Pizza</a></h3>
+                    <span class="span title-2">Price.1699</span>
+                  </div>
+                  <p class="card-text label-1">Loaded with pepperoni slices and melted cheese.</p>
+               </div>
+              </div>
+            </li>
+
+           <li>
+              <div class="menu-card hover:card">
+                <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+                  <img src="assets\images\Menu-18 .png" width="100" height="100" loading="lazy" alt="Chicken Tikka Pizza" class="img-cover">
+                </figure>
+                <div>
+                 <div class="title-wrapper">
+                    <h3 class="title-3"><a href="#" class="card-title">Chicken Tikka Pizza</a></h3>
+                    <span class="span title-2">Price.1799</span>
+                  </div>
+                  <p class="card-text label-1">Spicy chicken tikka chunks on a cheesy base.</p>
+                </div>
+              </div>
+            </li>
+
+  <!-- Dessert Category -->
+<li class="full-width-heading" >
+  <h2 class="category-title" id="Dessert">🍰 Desserts</h2>
+</li>
+
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-19.png" width="100" height="100" loading="lazy" alt="Chocolate Cake" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper">
+          <h3 class="title-3"><a href="#" class="card-title">Chocolate Cake</a></h3>
+          <span class="span title-2">Price.1599</span>
+        </div>
+        <p class="card-text label-1">Rich moist chocolate cake topped with fudge.</p>
+      </div>
+    </div>
+  </li>
+
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-20.png" width="100" height="100" loading="lazy" alt="Cheesecake" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper">
+          <h3 class="title-3"><a href="#" class="card-title">Cheesecake</a></h3>
+          <span class="badge label-1">Popular</span>
+          <span class="span title-2">Price.1699</span>
+        </div>
+        <p class="card-text label-1">Creamy cheesecake with a buttery graham crust.</p>
+      </div>
+    </div>
+  </li>
+
+  <li>
+  <div class="menu-card hover:card">
+    <figure class="card-banner img-holder" style="--width:100; --height:100;">
+      <img src="assets\images\chocalte-brownies.png" width="100" height="100" loading="lazy" alt="Brownie" class="img-cover">
+    </figure>
+    <div>
+      <div class="title-wrapper">
+        <h3 class="title-3"><a href="#" class="card-title">Chocolate Brownie</a></h3>
+        <span class="span title-2">Price.699</span>
+      </div>
+      <p class="card-text label-1">Warm chocolate brownie served with sauce.</p>
+    </div>
+  </div>
+</li>
+
+<li>
+  <div class="menu-card hover:card">
+    <figure class="card-banner img-holder" style="--width:100; --height:100;">
+      <img src="assets\images\Gulab-Jamun.png" width="100" height="100" loading="lazy" alt="Gulab Jamun" class="img-cover">
+    </figure>
+    <div>
+      <div class="title-wrapper">
+        <h3 class="title-3"><a href="#" class="card-title">Gulab Jamun</a></h3>
+        <span class="span title-2">Price.399</span>
+      </div>
+      <p class="card-text label-1">Soft milk dumplings soaked in sugar syrup.</p>
+    </div>
+  </div>
+</li>
+
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-21.png" width="100" height="100" loading="lazy" alt="Ice Cream Sundae" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper">
+          <h3 class="title-3"><a href="#" class="card-title">Ice Cream Sundae</a></h3>
+          <span class="span title-2">Price.499</span>
+        </div>
+        <p class="card-text label-1">Vanilla ice cream topped with chocolate syrup and nuts.</p>
+      </div>
+    </div>
+  </li>
+  <!-- Drinks Category -->
+<li class="full-width-heading">
+  <h2 class="category-title" id="Drink">🍹 Drinks</h2>
+</li>
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-22.png" width="100" height="100" loading="lazy" alt="Fresh Lime" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper" id="Drink">
+          <h3 class="title-3"><a href="#" class="card-title">Fresh Lime</a></h3>
+          <span class="span title-2">Price.399</span>
+        </div>
+        <p class="card-text label-1">Chilled lime juice with a balanced sweet and tangy flavor.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-23.png" width="100" height="100" loading="lazy" alt="Mint Margarita" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper">
+          <h3 class="title-3"><a href="#" class="card-title">Mint Margarita</a></h3>
+          <span class="badge label-1">Popular</span>
+          <span class="span title-2">Price.399</span>
+        </div>
+        <p class="card-text label-1">Refreshing mint blended with lemon and crushed ice.</p>
+      </div>
+    </div>
+  </li>
+  <li>
+    <div class="menu-card hover:card">
+      <figure class="card-banner img-holder" style="--width: 100; --height: 100;">
+        <img src="assets\images\Menu-24.png" width="100" height="100" loading="lazy" alt="Cold Coffee" class="img-cover">
+      </figure>
+      <div>
+        <div class="title-wrapper">
+          <h3 class="title-3"><a href="#" class="card-title">Cold Coffee</a></h3>
+          <span class="span title-2">Price.499</span>
+        </div>
+        <p class="card-text label-1">Smooth iced coffee topped with whipped cream.</p>
+      </div>
+    </div>
+  </li>
+    </ul>
+    <p class="menu-text text-center">
+      During winter daily from <span class="span">7:00 pm</span> to <span class="span">9:00 pm</span>
+    </p>
+
+    <img src="./assets/images/shape-5.png" width="921" height="1036" loading="lazy" alt="shape" class="shape shape-2 move-anim">
+    <img src="./assets/images/shape-6.png" width="343" height="345" loading="lazy" alt="shape" class="shape shape-3 move-anim">
+  </div>
+</section>
+      <!-- 
+        - #TESTIMONIALS
+      -->
+      <section class="section testi text-center has-bg-image"
+        style="background-image: url('./assets/images/new-background.jpg')" aria-label="testimonials">
+        <div class="container">
+          <div class="quote">”</div>
+          <p class="headline-2 testi-text">
+            I wanted to thank you for inviting me down for that amazing dinner the other night. The food was extraordinary.
+          </p>
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+          <div class="profile">
+            <img src="assets\images\testi-avatar.png" width="100" height="100" loading="lazy" alt="Shameer Mallick"
+              class="img">
+            <p class="label-2 profile-name">Shameer Mallick</p>
+          </div>
+        </div>
+      </section>
+     
+     
+      <!--#RESERVATION-->
+      <section class="reservation">
+        <div class="container">
+          <div class="form reservation-form bg-black-10">
+<form action="save_reservation.php" method="POST" class="form-left">
+  <h2 class="headline-1 text-center">Online Reservation</h2>
+  <div class="input-wrapper">
+    <input type="text" name="name" placeholder="Your Name" class="input-field" required>
+    <input type="tel" name="phone" placeholder="Phone Number" class="input-field" required>
+  </div>
+  <div class="input-wrapper">
+    <div class="icon-wrapper">
+      <select name="person" class="input-field">
+        <option value="1">1 Person</option>
+        <option value="2">2 Person</option>
+        <option value="3">3 Person</option>
+        <option value="4">4 Person</option>
+        <option value="5">5 Person</option>
+        <option value="6">6 Person</option>
+      </select>
+    </div>
+    <div class="icon-wrapper">
+      <input type="date" name="reservation-date" class="input-field" required>
+    </div>
+    <div class="icon-wrapper">
+      <select name="reservation-time" class="input-field" required>
+        <option value="11:00 AM">11 : 00 am</option>
+        <option value="12:00 PM">12 : 00 pm</option>
+        <option value="01:00 PM">01 : 00 pm</option>
+        <option value="02:00 PM">02 : 00 pm</option>
+        <option value="03:00 PM">03 : 00 pm</option>
+        <option value="04:00 PM">04 : 00 pm</option>
+        <option value="05:00 PM">05 : 00 pm</option>
+        <option value="06:00 PM">06 : 00 pm</option>
+        <option value="19:00">07 : 00 pm</option>
+        <option value="20:00">08 : 00 pm</option>
+        <option value="21:00">09 : 00 pm</option>
+        <option value="22:00">10 : 00 pm</option>
+        <option value="23:00">11 : 00 pm</option>
+        <option value="24:00">12 : 00 am</option>
+        <option value="01:00">01 : 00 am</option>
+        <option value="02:00">02 : 00 am</option>
+      </select>
+    </div>
+  </div>
+  <textarea name="message" placeholder="Message" class="input-field"></textarea>
+  <button type="submit" class="btn btn-secondary">
+    <span class="text text-1">Book A Table</span>
+    <span class="text text-2">Book A Table</span>
+  </button>
+  <a href="view_reservations.php" class="btn btn-primary">
+    <span class="text text-1" align="center">View Reservation</span>
+    <span class="text text-2">View Reservation</span>
+</a>
+</form>
+            <div id="contactus" class="form-right text-center" style="background-image: url('./assets/images/form-pattern.png')">
+              <h2 class="headline-1 text-center">Contact Us</h2>
+              <p class="contact-label">Booking Request</p>
+              <a href="tel:+88123123456" class="body-1 contact-number hover-underline">+92 310  3034212</a>
+              <div class="separator"></div>
+              <p class="contact-label">Location</p>
+              <address class="body-4">
+                Husainabad Food St, Karachi <br>
+                Pakistan
+              </address>
+              <p class="contact-label">Lunch Time</p>
+              <p class="body-4">
+                Monday to Sunday <br>
+                11.00 am - 2.30pm
+              </p>
+              <p class="contact-label">Dinner Time</p>
+              <p class="body-4">
+                Monday to Sunday <br>
+                08.00 pm - 4:00 am
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      
+      <!--#FEATURES-->
+      <section class="section features text-center" aria-label="features">
+        <div class="container">
+          <p class="section-subtitle label-2">Why Choose Us</p>
+          <h2 class="headline-1 section-title">Our Strength</h2>
+          <ul class="grid-list">
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-1.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Hygienic Food</h3>
+                <p class="label-1 card-text">Prepared under strict hygiene standards using fresh, quality ingredients.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-2.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Fresh Environment</h3>
+                <p class="label-1 card-text">Clean, comfortable, and welcoming atmosphere for a pleasant dining experience.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-3.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Skilled Chefs</h3>
+                <p class="label-1 card-text">Expert chefs crafting delicious dishes with passion and precision using authentic techniques.</p>
+              </div>
+            </li>
+            <li class="feature-item">
+              <div class="feature-card">
+                <div class="card-icon">
+                  <img src="./assets/images/features-icon-4.png" width="100" height="80" loading="lazy" alt="icon">
+                </div>
+                <h3 class="title-2 card-title">Event & Party</h3>
+                <p class="label-1 card-text">Perfect venue and catering services for events, parties, and celebrations.</p>
+              </div>
+            </li>
+          </ul>
+          <img src="./assets/images/shape-7.png" width="208" height="178" loading="lazy" alt="shape"
+            class="shape shape-1">
+          <img src="./assets/images/shape-8.png" width="120" height="115" loading="lazy" alt="shape"
+            class="shape shape-2">
+        </div>
+      </section>
+      
+      <!--#EVENT-->
+      <section class="section event bg-black-10" aria-label="event">
+        <div class="container">
+          <p class="section-subtitle label-2 text-center">Recent Updates</p>
+          <h2 class="section-title headline-1 text-center">Upcoming Event</h2>
+          <ul class="grid-list">
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-1.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2022-09-15">01/01/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Food, Flavour</p>
+                  <h3 class="card-title title-2 text-center">
+                    Flavour so good you’ll try to eat with your eyes.
+                  </h3>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-2.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2022-09-08">08/01/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Healthy Food</p>
+                  <h3 class="card-title title-2 text-center">
+                    Flavour so good you’ll try to eat with your eyes.
+                  </h3>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="event-card has-before hover:shine">
+                <div class="card-banner img-holder" style="--width: 350; --height: 450;">
+                  <img src="./assets/images/event-3.jpg" width="350" height="450" loading="lazy"
+                    alt="Flavour so good you’ll try to eat with your eyes." class="img-cover">
+                  <time class="publish-date label-2" datetime="2022-09-03">15/01/2026</time>
+                </div>
+                <div class="card-content">
+                  <p class="card-subtitle label-2 text-center">Recipie</p>
+                  <h3 class="card-title title-2 text-center">
+                    Flavour so good you’ll try to eat with your eyes.
+                  </h3>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </article>
+  </main>
+  
+  <!--#FOOTER-->
+  <footer class="footer section has-bg-image text-center"
+    style="background-image: url('./assets/images/footer-bg.jpg')">
+    <div class="container">
+      <div class="footer-top grid-list">
+        <div class="footer-brand has-before has-after">
+          <a href="#" class="logo">
+            <img src="assets\images\1d47b1be-ff35-44b1-bf18-17d9cd967598.png" width="160" height="50" loading="lazy" alt="grilli home">
+          </a>
+          <address class="body-4">
+            Husainabad Food St, Karachi, Pakistan
+          </address>
+          <a href="#" class="body-4 contact-link">HaveliGrill20@gmail.com</a>
+          <a href="#" class="body-4 contact-link">Booking Request : +92 310 3034212</a>
+          <p class="body-4">Open : 08:00 am - 04:00 pm</p>
+          
+          <div class="wrapper">
+            <div class="separator"></div>
+            <div class="separator"></div>
+            <div class="separator"></div>
+          </div>
+           <div id="subscribe">
+          <p class="title-1">Exclusive Updates from Haveli Grill</p>
+          <p class="label-1">Subscribe us & Get <strong>25% OFF</strong></p>
+          <form action="Subscribes.php" method="POST" class="input-wrapper">
+            <div class="icon-wrapper">
+              <ion-icon name="mail-outline" aria-hidden="true"></ion-icon>
+              <input type="email" name="email_address" placeholder="Your email" autocomplete="off" class="input-field">
+            </div>
+            <button type="submit" class="btn btn-secondary">
+              <span class="text text-1">Subscribe</span>
+              <span class="text text-2" aria-hidden="true">Subscribe</span>
+            </button>
+          </form> 
+          </div>   
+        </div>
+
+        <ul class="footer-list">
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Home</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Menus</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">About Us</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Our Chefs</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Contact</a>
+          </li>
+        </ul>
+
+        <ul class="footer-list">
+          <li>
+            <a href="https://www.facebook.com/Mr.Shameer.001" target="_blank" class="label-2 footer-link hover-underline">Facebook</a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/_.whois.shameer/" target="_blank" class="label-2 footer-link hover-underline">Instagram</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Twitter</a>
+          </li>
+          <li>
+            <a href="https://www.youtube.com/channel/UCG6Cf0Y0s0qsm9Jcneo3Oog" target="_blank" class="label-2 footer-link hover-underline">Youtube</a>
+          </li>
+          <li>
+            <a href="#" class="label-2 footer-link hover-underline">Google Map</a>
+          </li>
+        </ul>
+    
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; 2025 Haveli Grill. All Rights Reserved | Crafted by developer <u>Shameer Mallick</u> 
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!--BACK TO TOP-->
+  <a href="#top" class="back-top-btn active" aria-label="back to top" data-back-top-btn>
+    <ion-icon name="chevron-up" aria-hidden="true"></ion-icon>
+  </a>
+
+  <!-- custom js link-->
+  <script src="./assets/js/script.js"></script>
+  
+  <!--ionicon link-->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+  <script>
+  function logout() {
+    const confirmLogout = confirm("Are you sure you want to logout?");
+    
+    if (confirmLogout) {
+      localStorage.removeItem("loggedIn"); // clear login flag
+      window.location.href = "login.html"; // redirect to login page
+    }
+    // If user clicks "Cancel", nothing happens
+  }
+</script>
+
+<script>
+  // Check if user is logged in
+  if(localStorage.getItem("loggedIn") !== "true") {
+    // If not logged in, redirect to login page
+    window.location.href = "login.html";
+  }
+</script>
+
+</body>
+</html>
